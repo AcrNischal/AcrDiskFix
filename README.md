@@ -15,9 +15,9 @@ Health checks · Mounting · Backups · Repairs · Formatting — all in one win
 
 ---
 
-> **Screenshot:** add one here, for example `docs/screenshot.png`
+> **Screenshot:** add one here, for example `assets/preview.png`
 >
-> `![AcrDiskFix](docs/screenshot.png)`
+![AcrDiskFix](assets/preview.png)
 
 ---
 
